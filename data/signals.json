@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T18:07:04.066234+07:00",
+  "generated_at": "2026-12-25T18:16:42.985925+07:00",
   "run_type": "pre_market",
   "market_summary": {
     "set_index": 0.0,
@@ -12,86 +12,86 @@
       "symbol": "PTT.BK",
       "name": "ปตท.",
       "sector": "Energy",
-      "price": 38.0,
-      "change_pct": -0.52,
+      "price": 38.099998474121094,
+      "change_pct": 0.26,
       "indicators": {
-        "price": 38.0,
-        "rsi_14": 48.27589382020994,
-        "ema_12": 37.93605125207088,
-        "ema_26": 38.12079222734637,
-        "macd": -0.1847409752754885,
-        "macd_signal": -0.292536816770716,
-        "macd_hist": 0.10779584149522753,
-        "sma_50": 38.95900016784668,
-        "sma_200": 36.89381093978882,
-        "atr_14": 0.44285801478794645,
+        "price": 38.099998474121094,
+        "rsi_14": 50.0,
+        "ema_12": 37.96127390161706,
+        "ema_26": 38.11925194728642,
+        "macd": -0.1579780456693598,
+        "macd_signal": -0.2656250599542917,
+        "macd_hist": 0.1076470142849319,
+        "sma_50": 38.9210001373291,
+        "sma_200": 36.913811435699465,
+        "atr_14": 0.4285722460065569,
         "cdc_zone": "red",
         "history_days": 241
       },
-      "technical_score": 0.17,
+      "technical_score": 0.077,
       "sentiment_score": -0.111,
-      "cci_short": 0.009,
-      "cci_medium": 0.009,
-      "cci_long": 0.1,
+      "cci_short": -0.055,
+      "cci_medium": -0.031,
+      "cci_long": 0.072,
       "news_count_7d": 9,
       "top_news": [
-        {
-          "headline": "TOP ต่อสัญญากู้ยืมเงินกับ PTT อีก 1 ปี วงเงินสูงสุด 2 หมื่นล้านบาท",
-          "source": "Kaohoon (scrape)",
-          "url": "https://www.kaohoon.com/news/890168",
-          "published_at": "2026-12-24T18:07:19.308635+07:00",
-          "sentiment": 0.0
-        },
         {
           "headline": "GPSC ต่ออายุสัญญา ICBL กับ PTT อีก 1 ปี วงเงินกู้สูงสุด 1 หมื่นล้านบาท",
           "source": "Kaohoon (scrape)",
           "url": "https://www.kaohoon.com/news/890172",
-          "published_at": "2026-12-24T18:07:19.308552+07:00",
+          "published_at": "2026-12-25T18:16:58.722987+07:00",
           "sentiment": 0.0
         },
         {
           "headline": "PTT ผนึกพันธมิตรขับเคลื่อน “ดิจิทัล-AI” สร้างมูลค่าธุรกิจกว่า 2.28 พันล้านบาท",
           "source": "Kaohoon (scrape)",
           "url": "https://www.kaohoon.com/news/890380",
-          "published_at": "2026-12-24T18:07:19.308464+07:00",
+          "published_at": "2026-12-25T18:16:58.722897+07:00",
           "sentiment": 0.0
         },
         {
           "headline": "PTT เพิ่มงบลงทุน 5 ปีแตะ 8.6 หมื่นล้าน เร่งขยาย LNG-โรงแยกก๊าซ โบรกชูเป้า 44.50 บาท",
           "source": "Kaohoon (scrape)",
           "url": "https://www.kaohoon.com/news/890542",
-          "published_at": "2026-12-24T18:07:19.308377+07:00",
+          "published_at": "2026-12-25T18:16:58.722791+07:00",
           "sentiment": 0.0
         },
         {
           "headline": "“PTT-ออมสิน” คว้ารางวัลรัฐวิสาหกิจยอดเยี่ยม “อนุทิน” หนุนลงทุน-พัฒนาคน รับยุค AI",
           "source": "Kaohoon (scrape)",
           "url": "https://www.kaohoon.com/news/local/890607",
-          "published_at": "2026-12-24T18:07:19.308281+07:00",
+          "published_at": "2026-12-25T18:16:58.722705+07:00",
           "sentiment": -1.0
+        },
+        {
+          "headline": "PTT คว้า 8 รางวัลรัฐวิสาหกิจปี 69 ตอกย้ำความมั่นคงพลังงาน-เติบโตยั่งยืน",
+          "source": "Kaohoon (scrape)",
+          "url": "https://www.kaohoon.com/pr/890894",
+          "published_at": "2026-12-25T18:16:58.722605+07:00",
+          "sentiment": 0.0
         }
       ],
       "recommendations": {
         "short_term": {
           "action": "HOLD",
-          "confidence": 0.5,
-          "target_price": 38.03,
-          "stop_loss": 36.1,
-          "reasoning": "CCI short-term = +0.01, RSI = 48.3, อยู่ในโซน red [rule-based fallback]"
+          "confidence": 0.53,
+          "target_price": 37.89,
+          "stop_loss": 36.2,
+          "reasoning": "CCI short-term = -0.06, RSI = 50.0, อยู่ในโซน red [rule-based fallback]"
         },
         "medium_term": {
           "action": "HOLD",
-          "confidence": 0.5,
-          "target_price": 38.03,
-          "stop_loss": 36.1,
-          "reasoning": "CCI medium-term = +0.01, RSI = 48.3, อยู่ในโซน red [rule-based fallback]"
+          "confidence": 0.52,
+          "target_price": 37.98,
+          "stop_loss": 36.2,
+          "reasoning": "CCI medium-term = -0.03, RSI = 50.0, อยู่ในโซน red [rule-based fallback]"
         },
         "long_term": {
           "action": "HOLD",
-          "confidence": 0.55,
-          "target_price": 38.38,
-          "stop_loss": 36.1,
-          "reasoning": "CCI long-term = +0.10, RSI = 48.3, อยู่ในโซน red [rule-based fallback]"
+          "confidence": 0.54,
+          "target_price": 38.37,
+          "stop_loss": 36.2,
+          "reasoning": "CCI long-term = +0.07, RSI = 50.0, อยู่ในโซน red [rule-based fallback]"
         }
       },
       "risk_flags": []
@@ -104,15 +104,15 @@
       "change_pct": 0.0,
       "indicators": {
         "price": 142.0,
-        "rsi_14": 42.857142857142854,
-        "ema_12": 141.54814149057708,
-        "ema_26": 142.95285126409706,
-        "macd": -1.4047097735199827,
-        "macd_signal": -1.7164273602467381,
-        "macd_hist": 0.3117175867267554,
-        "sma_50": 147.45,
-        "sma_200": 144.31450286865234,
-        "atr_14": 2.2142857142857144,
+        "rsi_14": 36.0,
+        "ema_12": 141.61765818433446,
+        "ema_26": 142.88226968485162,
+        "macd": -1.2646115005171623,
+        "macd_signal": -1.6260641830569509,
+        "macd_hist": 0.3614526825397886,
+        "sma_50": 147.32,
+        "sma_200": 144.36240982055665,
+        "atr_14": 2.107142857142857,
         "cdc_zone": "red",
         "history_days": 241
       },
@@ -127,35 +127,35 @@
           "headline": "PTTEP กางแผน 5 ปี ทุ่มงบ 3.41 หมื่นล้านเหรียญ ดันยอดขายปิโตรเลียมแตะ 6.49 แสนบาร์เรล",
           "source": "Kaohoon (scrape)",
           "url": "https://www.kaohoon.com/news/885458",
-          "published_at": "2026-12-24T18:07:31.950181+07:00",
+          "published_at": "2026-12-25T18:17:11.170087+07:00",
           "sentiment": 0.0
         },
         {
           "headline": "PTTEP รับแรงหนุนราคาก๊าซปี 70 ลุ้นกำไรแตะ 7 หมื่นล้าน โบรกเชียร์ซื้อเป้าสูงสุด 180 บาท",
           "source": "Kaohoon (scrape)",
           "url": "https://www.kaohoon.com/news/885900",
-          "published_at": "2026-12-24T18:07:31.950099+07:00",
+          "published_at": "2026-12-25T18:17:11.170002+07:00",
           "sentiment": 1.0
         },
         {
           "headline": "“ดาโอ” แนะเก็งกำไร PTTEP รับราคาน้ำมันพุ่ง ลุ้นกำไรปี 69 แตะ 8.9 หมื่นล้าน",
           "source": "Kaohoon (scrape)",
           "url": "https://www.kaohoon.com/stockanalysis/886257",
-          "published_at": "2026-12-24T18:07:31.950022+07:00",
+          "published_at": "2026-12-25T18:17:11.169919+07:00",
           "sentiment": 1.0
         },
         {
           "headline": "CGSI มอง SET แกว่งกรอบ 1,450-1,475 จุด จับตาผลประชุมเฟด ชู BDMS-PTTEP",
           "source": "Kaohoon (scrape)",
           "url": "https://www.kaohoon.com/news/887876",
-          "published_at": "2026-12-24T18:07:31.949941+07:00",
+          "published_at": "2026-12-25T18:17:11.169818+07:00",
           "sentiment": 0.0
         },
         {
           "headline": "CGSI มอง SET ผันผวนกรอบ 1,440-1,465 จุด แรงขายหุ้น AI กดดัน ชู BDMS-PTTEP",
           "source": "Kaohoon (scrape)",
           "url": "https://www.kaohoon.com/news/889167",
-          "published_at": "2026-12-24T18:07:31.949813+07:00",
+          "published_at": "2026-12-25T18:17:11.169690+07:00",
           "sentiment": -1.0
         }
       ],
@@ -165,21 +165,21 @@
           "confidence": 0.55,
           "target_price": 143.48,
           "stop_loss": 134.9,
-          "reasoning": "CCI short-term = +0.10, RSI = 42.9, อยู่ในโซน red [rule-based fallback]"
+          "reasoning": "CCI short-term = +0.10, RSI = 36.0, อยู่ในโซน red [rule-based fallback]"
         },
         "medium_term": {
           "action": "HOLD",
           "confidence": 0.52,
           "target_price": 142.5,
           "stop_loss": 134.9,
-          "reasoning": "CCI medium-term = +0.04, RSI = 42.9, อยู่ในโซน red [rule-based fallback]"
+          "reasoning": "CCI medium-term = +0.04, RSI = 36.0, อยู่ในโซน red [rule-based fallback]"
         },
         "long_term": {
           "action": "HOLD",
           "confidence": 0.56,
           "target_price": 140.34,
           "stop_loss": 134.9,
-          "reasoning": "CCI long-term = -0.12, RSI = 42.9, อยู่ในโซน red [rule-based fallback]"
+          "reasoning": "CCI long-term = -0.12, RSI = 36.0, อยู่ในโซน red [rule-based fallback]"
         }
       },
       "risk_flags": []
@@ -188,58 +188,86 @@
       "symbol": "AOT.BK",
       "name": "ท่าอากาศยานไทย",
       "sector": "Transport",
-      "price": 54.0,
-      "change_pct": 0.93,
+      "price": 53.5,
+      "change_pct": -0.93,
       "indicators": {
-        "price": 54.0,
-        "rsi_14": 38.325370323803064,
-        "ema_12": 53.98697199748357,
-        "ema_26": 55.22414693035507,
-        "macd": -1.237174932871497,
-        "macd_signal": -1.3516058142364438,
-        "macd_hist": 0.11443088136494683,
-        "sma_50": 57.162772216796874,
-        "sma_200": 57.223573989868164,
-        "atr_14": 1.0640153452442616,
+        "price": 53.5,
+        "rsi_14": 39.646201472455665,
+        "ema_12": 53.91205322863995,
+        "ema_26": 55.09643234292136,
+        "macd": -1.1843791142814126,
+        "macd_signal": -1.3181604742454376,
+        "macd_hist": 0.13378135996402496,
+        "sma_50": 57.099556045532225,
+        "sma_200": 57.23363683700561,
+        "atr_14": 1.0474612905099197,
         "cdc_zone": "red",
         "history_days": 241
       },
       "technical_score": -0.123,
-      "sentiment_score": 0.0,
-      "cci_short": 0.032,
-      "cci_medium": -0.045,
-      "cci_long": -0.252,
-      "news_count_7d": 1,
+      "sentiment_score": 0.333,
+      "cci_short": 0.232,
+      "cci_medium": 0.122,
+      "cci_long": -0.152,
+      "news_count_7d": 10,
       "top_news": [
         {
-          "headline": "สรุปกระดานรายใหญ่วันนี้ AOT มูลค่าสูงสุด 36 ล้านบาท",
-          "source": "Kaohoon",
-          "url": "https://www.kaohoon.com/summary/891865",
-          "published_at": "2026-12-24T17:38:10+07:00",
+          "headline": "AOT มอบของขวัญปีใหม่ 70 เปิดจอดรถฟรี 5 สนามบิน คาดผู้โดยสารแตะ 4.45 ล้านคน",
+          "source": "Kaohoon (scrape)",
+          "url": "https://www.kaohoon.com/pr/890077",
+          "published_at": "2026-12-25T18:17:22.602424+07:00",
+          "sentiment": 0.0
+        },
+        {
+          "headline": "ASPS ชี้ดัชนีปลายปีแกว่งแคบ ต่างชาติขาย 1.5 หมื่นล. ชู IVL–AOT เด่น",
+          "source": "Kaohoon (scrape)",
+          "url": "https://www.kaohoon.com/news/890370",
+          "published_at": "2026-12-25T18:17:22.602341+07:00",
+          "sentiment": 1.0
+        },
+        {
+          "headline": "AOT รับปีใหม่ 70 คาดผู้โดยสารดอนเมือง 9.4 แสนคน เปิดจอดรถฟรี 200 คัน",
+          "source": "Kaohoon (scrape)",
+          "url": "https://www.kaohoon.com/pr/890690",
+          "published_at": "2026-12-25T18:17:22.602257+07:00",
+          "sentiment": 0.0
+        },
+        {
+          "headline": "“เอเซียพลัส” ลุ้น Santa Rally หนุนดัชนี ชี้สถิติขึ้น 80% ชูหุ้นเด่น BBIK–SJWD–AOT",
+          "source": "Kaohoon (scrape)",
+          "url": "https://www.kaohoon.com/news/890917",
+          "published_at": "2026-12-25T18:17:22.602130+07:00",
+          "sentiment": 1.0
+        },
+        {
+          "headline": "“สุเชษฐ์” ลุ้น Window Dressing หนุน SET ทดสอบ 1,476 จุด ชู KKP-SPRC-CPN-AOT",
+          "source": "Kaohoon (scrape)",
+          "url": "https://www.kaohoon.com/news/890944",
+          "published_at": "2026-12-25T18:17:22.602047+07:00",
           "sentiment": 0.0
         }
       ],
       "recommendations": {
         "short_term": {
           "action": "HOLD",
-          "confidence": 0.52,
-          "target_price": 54.17,
-          "stop_loss": 51.3,
-          "reasoning": "CCI short-term = +0.03, RSI = 38.3, อยู่ในโซน red [rule-based fallback]"
+          "confidence": 0.62,
+          "target_price": 54.74,
+          "stop_loss": 50.82,
+          "reasoning": "CCI short-term = +0.23, RSI = 39.6, อยู่ในโซน red [rule-based fallback]"
         },
         "medium_term": {
           "action": "HOLD",
-          "confidence": 0.52,
-          "target_price": 53.76,
-          "stop_loss": 51.3,
-          "reasoning": "CCI medium-term = -0.04, RSI = 38.3, อยู่ในโซน red [rule-based fallback]"
+          "confidence": 0.56,
+          "target_price": 54.15,
+          "stop_loss": 50.82,
+          "reasoning": "CCI medium-term = +0.12, RSI = 39.6, อยู่ในโซน red [rule-based fallback]"
         },
         "long_term": {
           "action": "HOLD",
-          "confidence": 0.63,
-          "target_price": 52.64,
-          "stop_loss": 51.3,
-          "reasoning": "CCI long-term = -0.25, RSI = 38.3, อยู่ในโซน red [rule-based fallback]"
+          "confidence": 0.58,
+          "target_price": 52.69,
+          "stop_loss": 50.82,
+          "reasoning": "CCI long-term = -0.15, RSI = 39.6, อยู่ในโซน red [rule-based fallback]"
         }
       },
       "risk_flags": [
@@ -250,19 +278,19 @@
       "symbol": "CPALL.BK",
       "name": "ซีพี ออลล์",
       "sector": "Commerce",
-      "price": 51.0,
-      "change_pct": 0.49,
+      "price": 50.75,
+      "change_pct": -0.49,
       "indicators": {
-        "price": 51.0,
+        "price": 50.75,
         "rsi_14": 50.0,
-        "ema_12": 50.74542182189644,
-        "ema_26": 49.989908500549916,
-        "macd": 0.7555133213465268,
-        "macd_signal": 0.9646038546742388,
-        "macd_hist": -0.209090533327712,
-        "sma_50": 47.73699996948242,
-        "sma_200": 46.237525100708005,
-        "atr_14": 0.8535712105887276,
+        "ema_12": 50.7461261569893,
+        "ema_26": 50.04621157246114,
+        "macd": 0.6999145845281589,
+        "macd_signal": 0.9116660033413599,
+        "macd_hist": -0.21175141881320103,
+        "sma_50": 47.901999969482425,
+        "sma_200": 46.24672700881958,
+        "atr_14": 0.817856924874442,
         "cdc_zone": "green",
         "history_days": 241
       },
@@ -277,35 +305,35 @@
           "headline": "เปิดโผ 19 หุ้น SET50 แกร่งสวนตลาดเดือน พ.ย. 69 ชู CPALL แชมป์รีเทิร์น 17%",
           "source": "Kaohoon (scrape)",
           "url": "https://www.kaohoon.com/news/886829",
-          "published_at": "2026-12-24T18:07:43.839050+07:00",
+          "published_at": "2026-12-25T18:17:34.019944+07:00",
           "sentiment": 0.0
         },
         {
           "headline": "CGSI ชี้ SET ไซด์เวย์ 1,470-1,485 จุด จับตาจ้างงานสหรัฐฯ ชู THAI-CPALL",
           "source": "Kaohoon (scrape)",
           "url": "https://www.kaohoon.com/news/887005",
-          "published_at": "2026-12-24T18:07:43.838972+07:00",
+          "published_at": "2026-12-25T18:17:34.019859+07:00",
           "sentiment": 0.0
         },
         {
           "headline": "“บล.กรุงศรี” มอง SET ไซด์เวย์อัพ ชู GPSC-CPALL-ICHI หุ้นเด่น",
           "source": "Kaohoon (scrape)",
           "url": "https://www.kaohoon.com/news/887447",
-          "published_at": "2026-12-24T18:07:43.838893+07:00",
+          "published_at": "2026-12-25T18:17:34.019764+07:00",
           "sentiment": 1.0
         },
         {
           "headline": "CGSI มอง SET เสี่ยงปรับฐาน เซ่นแรงขายหุ้น AI-เทคฯ จับตาเฟด ชู BDMS-CPALL",
           "source": "Kaohoon (scrape)",
           "url": "https://www.kaohoon.com/news/887539",
-          "published_at": "2026-12-24T18:07:43.838810+07:00",
+          "published_at": "2026-12-25T18:17:34.019681+07:00",
           "sentiment": 0.0
         },
         {
           "headline": "“กรภัทร” ลุ้น SET พรุ่งนี้รีบาวด์! เมินเฟดขึ้นดอกเบี้ย แนะเก็บ ADVANC-AAV-BA-CPALL",
           "source": "Kaohoon (scrape)",
           "url": "https://www.kaohoon.com/news/888235",
-          "published_at": "2026-12-24T18:07:43.838727+07:00",
+          "published_at": "2026-12-25T18:17:34.019598+07:00",
           "sentiment": 1.0
         }
       ],
@@ -313,22 +341,22 @@
         "short_term": {
           "action": "BUY",
           "confidence": 0.66,
-          "target_price": 52.65,
-          "stop_loss": 48.45,
+          "target_price": 52.39,
+          "stop_loss": 48.21,
           "reasoning": "CCI short-term = +0.32, RSI = 50.0, อยู่ในโซน green [rule-based fallback]"
         },
         "medium_term": {
           "action": "BUY",
           "confidence": 0.67,
-          "target_price": 52.71,
-          "stop_loss": 48.45,
+          "target_price": 52.45,
+          "stop_loss": 48.21,
           "reasoning": "CCI medium-term = +0.34, RSI = 50.0, อยู่ในโซน green [rule-based fallback]"
         },
         "long_term": {
           "action": "BUY",
           "confidence": 0.7,
-          "target_price": 53.02,
-          "stop_loss": 48.45,
+          "target_price": 52.76,
+          "stop_loss": 48.21,
           "reasoning": "CCI long-term = +0.40, RSI = 50.0, อยู่ในโซน green [rule-based fallback]"
         }
       },
@@ -338,19 +366,19 @@
       "symbol": "ADVANC.BK",
       "name": "แอดวานซ์ อินโฟร์ เซอร์วิส",
       "sector": "Telecom",
-      "price": 342.0,
-      "change_pct": 0.88,
+      "price": 340.0,
+      "change_pct": -0.58,
       "indicators": {
-        "price": 342.0,
-        "rsi_14": 58.33333333333334,
-        "ema_12": 335.62423353900556,
-        "ema_26": 335.31499955711166,
-        "macd": 0.3092339818938967,
-        "macd_signal": -0.9768950297047686,
-        "macd_hist": 1.2861290115986654,
-        "sma_50": 335.66,
-        "sma_200": 349.81039474487307,
-        "atr_14": 4.285714285714286,
+        "price": 340.0,
+        "rsi_14": 60.0,
+        "ema_12": 336.29742837915853,
+        "ema_26": 335.6620366269537,
+        "macd": 0.6353917522048391,
+        "macd_signal": -0.6544376733208341,
+        "macd_hist": 1.2898294255256733,
+        "sma_50": 335.76,
+        "sma_200": 349.7169497680664,
+        "atr_14": 4.142857142857143,
         "cdc_zone": "green",
         "history_days": 241
       },
@@ -365,35 +393,35 @@
           "headline": "เปิด 5 หุ้นต่างชาติไล่ซื้อผ่าน NVDR พบ ADVANC สูงสุด 416 ล้านบาท",
           "source": "Kaohoon (scrape)",
           "url": "https://www.kaohoon.com/news/889150",
-          "published_at": "2026-12-24T18:07:55.743598+07:00",
+          "published_at": "2026-12-25T18:17:45.848011+07:00",
           "sentiment": 0.0
         },
         {
           "headline": "บล.เอเซีย พลัส ชู ADVANC กำไรปี 70 โต 9% รับธุรกิจมือถือแกร่ง แนะซื้อเป้า 428 บาท",
           "source": "Kaohoon (scrape)",
           "url": "https://www.kaohoon.com/news/889757",
-          "published_at": "2026-12-24T18:07:55.743521+07:00",
+          "published_at": "2026-12-25T18:17:45.847927+07:00",
           "sentiment": 1.0
         },
         {
           "headline": "3 โบรกชู ADVANC โค้งท้ายปี รับไฮซีซั่น-ยอดขาย iPhone 18 หนุน เป้าสูงสุด 414 บาท",
           "source": "Kaohoon (scrape)",
           "url": "https://www.kaohoon.com/news/889935",
-          "published_at": "2026-12-24T18:07:55.743440+07:00",
+          "published_at": "2026-12-25T18:17:45.847829+07:00",
           "sentiment": 0.0
         },
         {
           "headline": "KKPS เชียร์ซื้อ ADVANC เป้า 420 บาท ลุ้นกำไร Q4 โต 11% แตะ 1.38 หมื่นลบ.",
           "source": "Kaohoon (scrape)",
           "url": "https://www.kaohoon.com/news/889998",
-          "published_at": "2026-12-24T18:07:55.743306+07:00",
+          "published_at": "2026-12-25T18:17:45.847745+07:00",
           "sentiment": 0.0
         },
         {
           "headline": "สรุปกระดานรายใหญ่วันนี้ ADVANC มูลค่าสูงสุด 129.12 ล้านบาท",
           "source": "Kaohoon (scrape)",
           "url": "https://www.kaohoon.com/summary/890127",
-          "published_at": "2026-12-24T18:07:55.743208+07:00",
+          "published_at": "2026-12-25T18:17:45.847661+07:00",
           "sentiment": 0.0
         }
       ],
@@ -401,23 +429,23 @@
         "short_term": {
           "action": "HOLD",
           "confidence": 0.59,
-          "target_price": 348.43,
-          "stop_loss": 324.9,
-          "reasoning": "CCI short-term = +0.19, RSI = 58.3, อยู่ในโซน green [rule-based fallback]"
+          "target_price": 346.39,
+          "stop_loss": 323.0,
+          "reasoning": "CCI short-term = +0.19, RSI = 60.0, อยู่ในโซน green [rule-based fallback]"
         },
         "medium_term": {
           "action": "HOLD",
           "confidence": 0.59,
-          "target_price": 348.22,
-          "stop_loss": 324.9,
-          "reasoning": "CCI medium-term = +0.18, RSI = 58.3, อยู่ในโซน green [rule-based fallback]"
+          "target_price": 346.19,
+          "stop_loss": 323.0,
+          "reasoning": "CCI medium-term = +0.18, RSI = 60.0, อยู่ในโซน green [rule-based fallback]"
         },
         "long_term": {
           "action": "HOLD",
           "confidence": 0.54,
-          "target_price": 339.61,
-          "stop_loss": 324.9,
-          "reasoning": "CCI long-term = -0.07, RSI = 58.3, อยู่ในโซน green [rule-based fallback]"
+          "target_price": 337.62,
+          "stop_loss": 323.0,
+          "reasoning": "CCI long-term = -0.07, RSI = 60.0, อยู่ในโซน green [rule-based fallback]"
         }
       },
       "risk_flags": [
@@ -429,85 +457,85 @@
       "name": "กสิกรไทย",
       "sector": "Banking",
       "price": 251.0,
-      "change_pct": 1.21,
+      "change_pct": 0.0,
       "indicators": {
         "price": 251.0,
-        "rsi_14": 46.15384615384615,
-        "ema_12": 247.83321295540978,
-        "ema_26": 247.785489865892,
-        "macd": 0.04772308951777404,
-        "macd_signal": 0.24314652427008243,
-        "macd_hist": -0.1954234347523084,
-        "sma_50": 245.38,
-        "sma_200": 221.23290618896485,
-        "atr_14": 3.9285714285714284,
+        "rsi_14": 52.17391304347826,
+        "ema_12": 248.32041096226982,
+        "ema_26": 248.02360173585265,
+        "macd": 0.29680922641716734,
+        "macd_signal": 0.2538790543125886,
+        "macd_hist": 0.04293017210457872,
+        "sma_50": 245.8,
+        "sma_200": 221.5546425628662,
+        "atr_14": 3.7142857142857144,
         "cdc_zone": "green",
         "history_days": 241
       },
-      "technical_score": 0.19,
-      "sentiment_score": 0.2,
-      "cci_short": 0.148,
-      "cci_medium": 0.175,
-      "cci_long": 0.305,
+      "technical_score": 0.417,
+      "sentiment_score": 0.3,
+      "cci_short": 0.288,
+      "cci_medium": 0.365,
+      "cci_long": 0.475,
       "news_count_7d": 10,
       "top_news": [
-        {
-          "headline": "เปิด 5 อันดับหุ้นต่างชาติขายสุทธิผ่าน NVDR พบ KBANK สูงสุด 707 ล้านบาท",
-          "source": "Kaohoon (scrape)",
-          "url": "https://www.kaohoon.com/news/889590",
-          "published_at": "2026-12-24T18:08:07.218596+07:00",
-          "sentiment": 0.0
-        },
-        {
-          "headline": "CGSI มอง SET ฟื้นกรอบ 1,430-1,450 จุด รับแรงซื้อหุ้นชิป ชู DELTA-KBANK เด่น",
-          "source": "Kaohoon (scrape)",
-          "url": "https://www.kaohoon.com/news/889604",
-          "published_at": "2026-12-24T18:08:07.218520+07:00",
-          "sentiment": 1.0
-        },
-        {
-          "headline": "CGSI ชี้ SET ฟื้นตัว รับแรงซื้อหุ้นเทคฯ-ต่ออายุ Uptick ชู DELTA-KBANK",
-          "source": "Kaohoon (scrape)",
-          "url": "https://www.kaohoon.com/news/889976",
-          "published_at": "2026-12-24T18:08:07.218442+07:00",
-          "sentiment": 0.0
-        },
         {
           "headline": "“พาย” แนะลงทุน BBL-KBANK-KTB-KKP-CREDIT รับ ธปท. ยังไม่เปิดไลเซนส์ “แบงก์ต่างชาติ”",
           "source": "Kaohoon (scrape)",
           "url": "https://www.kaohoon.com/news/local/889960",
-          "published_at": "2026-12-24T18:08:07.218362+07:00",
+          "published_at": "2026-12-25T18:17:56.852676+07:00",
           "sentiment": -1.0
         },
         {
           "headline": "KBANK มองกรอบเงินบาทสัปดาห์หน้า 33.80-34.50 บ. จับตาประชุม กนง.",
           "source": "Kaohoon (scrape)",
           "url": "https://www.kaohoon.com/news/890226",
-          "published_at": "2026-12-24T18:08:07.218262+07:00",
+          "published_at": "2026-12-25T18:17:56.852591+07:00",
+          "sentiment": 0.0
+        },
+        {
+          "headline": "BLS แนะสะสม KTB–KBANK ชี้สถิติซื้อก่อน XD รับผลตอบแทนสูง 82%",
+          "source": "Kaohoon (scrape)",
+          "url": "https://www.kaohoon.com/news/890544",
+          "published_at": "2026-12-25T18:17:56.852507+07:00",
+          "sentiment": 0.0
+        },
+        {
+          "headline": "DAOL มองบวก “กลุ่มแบงก์” หลังสินเชื่อ พ.ย.โต 1.7% ชูหุ้นเด่น KTB–KBANK",
+          "source": "Kaohoon (scrape)",
+          "url": "https://www.kaohoon.com/news/891042",
+          "published_at": "2026-12-25T18:17:56.852424+07:00",
+          "sentiment": 1.0
+        },
+        {
+          "headline": "KBANK แจกทุนป.โท รวม 8 ทุนเต็มจำนวน ปั้นบุคลากรการเงิน",
+          "source": "Kaohoon (scrape)",
+          "url": "https://www.kaohoon.com/news/891280",
+          "published_at": "2026-12-25T18:17:56.852341+07:00",
           "sentiment": 0.0
         }
       ],
       "recommendations": {
         "short_term": {
           "action": "HOLD",
-          "confidence": 0.57,
-          "target_price": 254.71,
+          "confidence": 0.64,
+          "target_price": 258.23,
           "stop_loss": 238.45,
-          "reasoning": "CCI short-term = +0.15, RSI = 46.2, อยู่ในโซน green [rule-based fallback]"
+          "reasoning": "CCI short-term = +0.29, RSI = 52.2, อยู่ในโซน green [rule-based fallback]"
         },
         "medium_term": {
-          "action": "HOLD",
-          "confidence": 0.59,
-          "target_price": 255.39,
+          "action": "BUY",
+          "confidence": 0.68,
+          "target_price": 260.16,
           "stop_loss": 238.45,
-          "reasoning": "CCI medium-term = +0.17, RSI = 46.2, อยู่ในโซน green [rule-based fallback]"
+          "reasoning": "CCI medium-term = +0.36, RSI = 52.2, อยู่ในโซน green [rule-based fallback]"
         },
         "long_term": {
           "action": "BUY",
-          "confidence": 0.65,
-          "target_price": 258.66,
+          "confidence": 0.74,
+          "target_price": 262.92,
           "stop_loss": 238.45,
-          "reasoning": "CCI long-term = +0.30, RSI = 46.2, อยู่ในโซน green [rule-based fallback]"
+          "reasoning": "CCI long-term = +0.47, RSI = 52.2, อยู่ในโซน green [rule-based fallback]"
         }
       },
       "risk_flags": []
@@ -517,18 +545,18 @@
       "name": "ไทยพาณิชย์",
       "sector": "Banking",
       "price": 156.0,
-      "change_pct": 1.63,
+      "change_pct": 0.0,
       "indicators": {
         "price": 156.0,
-        "rsi_14": 50.0,
-        "ema_12": 153.47220753293624,
-        "ema_26": 153.17085821314103,
-        "macd": 0.3013493197952073,
-        "macd_signal": 0.26034315564765304,
-        "macd_hist": 0.04100616414755426,
-        "sma_50": 151.88,
-        "sma_200": 144.50635383605956,
-        "atr_14": 2.0357142857142856,
+        "rsi_14": 55.99999999999999,
+        "ema_12": 153.86109868171528,
+        "ema_26": 153.3804242795596,
+        "macd": 0.48067440215567103,
+        "macd_signal": 0.30440939461586203,
+        "macd_hist": 0.176265007539809,
+        "sma_50": 152.12,
+        "sma_200": 144.60513641357423,
+        "atr_14": 1.9285714285714286,
         "cdc_zone": "green",
         "history_days": 241
       },
@@ -540,38 +568,38 @@
       "news_count_7d": 10,
       "top_news": [
         {
-          "headline": "SCB Financial Markets คาดกรอบเงินบาท 33.90-34.15 บาท/ดอลลาร์",
-          "source": "Kaohoon (scrape)",
-          "url": "https://www.kaohoon.com/news/889979",
-          "published_at": "2026-12-24T18:08:19.313128+07:00",
-          "sentiment": 0.0
-        },
-        {
-          "headline": "SCB Financial Markets คาดกรอบเงินบาท 34.10-34.35 บาท/ดอลลาร์",
-          "source": "Kaohoon (scrape)",
-          "url": "https://www.kaohoon.com/news/890362",
-          "published_at": "2026-12-24T18:08:19.313049+07:00",
-          "sentiment": 0.0
-        },
-        {
           "headline": "SCB อัพเกรด Gold Marketplace เพิ่ม DCA–Limit Order ซื้อทองเริ่มต้น 30 ดอลลาร์",
           "source": "Kaohoon (scrape)",
           "url": "https://www.kaohoon.com/news/890483",
-          "published_at": "2026-12-24T18:08:19.312971+07:00",
+          "published_at": "2026-12-25T18:18:08.553548+07:00",
           "sentiment": 1.0
         },
         {
           "headline": "SCB EIC เตือนภาษีชิปสหรัฐฯ ระลอกใหม่ กระทบส่งออกไทย–ดาต้าเซ็นเตอร์",
           "source": "Kaohoon (scrape)",
           "url": "https://www.kaohoon.com/news/890679",
-          "published_at": "2026-12-24T18:08:19.312894+07:00",
+          "published_at": "2026-12-25T18:18:08.553466+07:00",
           "sentiment": 0.0
         },
         {
           "headline": "SCB Financial Markets คาดกรอบเงินบาท 33.70-34.00 บาท/ดอลลาร์",
           "source": "Kaohoon (scrape)",
           "url": "https://www.kaohoon.com/news/890879",
-          "published_at": "2026-12-24T18:08:19.312818+07:00",
+          "published_at": "2026-12-25T18:18:08.553384+07:00",
+          "sentiment": 0.0
+        },
+        {
+          "headline": "SCB WEALTH จับมือ BlackRock แนะกระจายลงทุน คาดกำไร บจ.ทั่วโลกปี 70 โตเกิน 10%",
+          "source": "Kaohoon (scrape)",
+          "url": "https://www.kaohoon.com/news/891055",
+          "published_at": "2026-12-25T18:18:08.553297+07:00",
+          "sentiment": 0.0
+        },
+        {
+          "headline": "SCB Financial Markets คาดกรอบเงินบาท 33.90-34.20 บาท/ดอลลาร์",
+          "source": "Kaohoon (scrape)",
+          "url": "https://www.kaohoon.com/news/891231",
+          "published_at": "2026-12-25T18:18:08.553217+07:00",
           "sentiment": 0.0
         }
       ],
@@ -581,21 +609,21 @@
           "confidence": 0.61,
           "target_price": 159.56,
           "stop_loss": 148.2,
-          "reasoning": "CCI short-term = +0.23, RSI = 50.0, อยู่ในโซน green [rule-based fallback]"
+          "reasoning": "CCI short-term = +0.23, RSI = 56.0, อยู่ในโซน green [rule-based fallback]"
         },
         "medium_term": {
           "action": "BUY",
           "confidence": 0.66,
           "target_price": 160.91,
           "stop_loss": 148.2,
-          "reasoning": "CCI medium-term = +0.32, RSI = 50.0, อยู่ในโซน green [rule-based fallback]"
+          "reasoning": "CCI medium-term = +0.32, RSI = 56.0, อยู่ในโซน green [rule-based fallback]"
         },
         "long_term": {
           "action": "BUY",
           "confidence": 0.72,
           "target_price": 162.94,
           "stop_loss": 148.2,
-          "reasoning": "CCI long-term = +0.45, RSI = 50.0, อยู่ในโซน green [rule-based fallback]"
+          "reasoning": "CCI long-term = +0.45, RSI = 56.0, อยู่ในโซน green [rule-based fallback]"
         }
       },
       "risk_flags": []
@@ -604,86 +632,86 @@
       "symbol": "BBL.BK",
       "name": "กรุงเทพ",
       "sector": "Banking",
-      "price": 187.5,
-      "change_pct": 0.54,
+      "price": 188.5,
+      "change_pct": 0.53,
       "indicators": {
-        "price": 187.5,
-        "rsi_14": 59.183673469387756,
-        "ema_12": 182.00342335090528,
-        "ema_26": 181.68706653008118,
-        "macd": 0.31635682082409744,
-        "macd_signal": -0.618732944670615,
-        "macd_hist": 0.9350897654947125,
-        "sma_50": 182.24,
-        "sma_200": 177.33210609436034,
-        "atr_14": 2.7857142857142856,
+        "price": 188.5,
+        "rsi_14": 68.88888888888889,
+        "ema_12": 183.00289668153525,
+        "ema_26": 182.19172827274906,
+        "macd": 0.8111684087861875,
+        "macd_signal": -0.3327526792590193,
+        "macd_hist": 1.1439210880452069,
+        "sma_50": 182.36,
+        "sma_200": 177.45240982055665,
+        "atr_14": 2.607142857142857,
         "cdc_zone": "green",
         "history_days": 241
       },
       "technical_score": 0.417,
-      "sentiment_score": 0.067,
-      "cci_short": 0.148,
-      "cci_medium": 0.248,
-      "cci_long": 0.405,
+      "sentiment_score": -0.033,
+      "cci_short": 0.088,
+      "cci_medium": 0.198,
+      "cci_long": 0.375,
       "news_count_7d": 10,
       "top_news": [
-        {
-          "headline": "BBL เดินเกมรุกสินเชื่อปี 70 มั่นใจโตเด่น ชู FDI หนุนเศรษฐกิจ",
-          "source": "Kaohoon (scrape)",
-          "url": "https://www.kaohoon.com/news/884449",
-          "published_at": "2026-12-24T18:08:31.016453+07:00",
-          "sentiment": 1.0
-        },
         {
           "headline": "BBL เปิดเวทีโจทย์ใหญ่ประเทศไทย แนะรัฐ-เอกชนเร่งปรับตัว รับห่วงโซ่อุปทานโลก",
           "source": "Kaohoon (scrape)",
           "url": "https://www.kaohoon.com/news/884537",
-          "published_at": "2026-12-24T18:08:31.016372+07:00",
+          "published_at": "2026-12-25T18:18:20.036617+07:00",
           "sentiment": 0.0
         },
         {
           "headline": "ผู้ประกันตน ม.40 เฮ! BBL เปิดจ่ายเงินสมทบผ่าน “โมบายแบงก์กิ้ง”",
           "source": "Kaohoon (scrape)",
           "url": "https://www.kaohoon.com/pr/885077",
-          "published_at": "2026-12-24T18:08:31.016283+07:00",
+          "published_at": "2026-12-25T18:18:20.036533+07:00",
           "sentiment": 0.0
         },
         {
           "headline": "“พาย” แนะลงทุน BBL-KBANK-KTB-KKP-CREDIT รับ ธปท. ยังไม่เปิดไลเซนส์ “แบงก์ต่างชาติ”",
           "source": "Kaohoon (scrape)",
           "url": "https://www.kaohoon.com/news/local/889960",
-          "published_at": "2026-12-24T18:08:31.016177+07:00",
+          "published_at": "2026-12-25T18:18:20.036440+07:00",
           "sentiment": -1.0
         },
         {
           "headline": "BBL จับตา FDI หนุนเศรษฐกิจ แนะ SME เร่งปรับตัวรับโอกาสใหม่",
           "source": "Kaohoon (scrape)",
           "url": "https://www.kaohoon.com/news/890028",
-          "published_at": "2026-12-24T18:08:31.016095+07:00",
+          "published_at": "2026-12-25T18:18:20.036360+07:00",
           "sentiment": 0.0
+        },
+        {
+          "headline": "BBL บวกต่อ 1% โบรกชี้สินเชื่อแกร่ง หนุนกำไร Q4 โต 15% ชูเป้า 198 บาท",
+          "source": "Kaohoon (scrape)",
+          "url": "https://www.kaohoon.com/breakingnews/891273",
+          "published_at": "2026-12-25T18:18:20.036277+07:00",
+          "sentiment": 1.0
         }
       ],
       "recommendations": {
         "short_term": {
           "action": "HOLD",
-          "confidence": 0.57,
-          "target_price": 190.27,
-          "stop_loss": 178.12,
-          "reasoning": "CCI short-term = +0.15, RSI = 59.2, อยู่ในโซน green [rule-based fallback]"
+          "confidence": 0.54,
+          "target_price": 190.16,
+          "stop_loss": 179.07,
+          "reasoning": "CCI short-term = +0.09, RSI = 68.9, อยู่ในโซน green [rule-based fallback]"
         },
         "medium_term": {
           "action": "HOLD",
-          "confidence": 0.62,
-          "target_price": 192.15,
-          "stop_loss": 178.12,
-          "reasoning": "CCI medium-term = +0.25, RSI = 59.2, อยู่ในโซน green [rule-based fallback]"
+          "confidence": 0.6,
+          "target_price": 192.23,
+          "stop_loss": 179.07,
+          "reasoning": "CCI medium-term = +0.20, RSI = 68.9, อยู่ในโซน green [rule-based fallback]"
         },
         "long_term": {
           "action": "BUY",
-          "confidence": 0.7,
-          "target_price": 195.09,
-          "stop_loss": 178.12,
-          "reasoning": "CCI long-term = +0.41, RSI = 59.2, อยู่ในโซน green [rule-based fallback]"
+          "confidence": 0.69,
+          "target_price": 195.57,
+          "stop_loss": 179.07,
+          "reasoning": "CCI long-term = +0.38, RSI = 68.9, อยู่ในโซน green [rule-based fallback]"
         }
       },
       "risk_flags": []
@@ -692,19 +720,19 @@
       "symbol": "BDMS.BK",
       "name": "กรุงเทพดุสิตเวชการ",
       "sector": "Healthcare",
-      "price": 20.25,
-      "change_pct": -0.49,
+      "price": 20.350000381469727,
+      "change_pct": 0.49,
       "indicators": {
-        "price": 20.25,
-        "rsi_14": 34.883727119574814,
-        "ema_12": 20.51805074400154,
-        "ema_26": 20.483050587479724,
-        "macd": 0.03500015652181432,
-        "macd_signal": 0.13356477435081088,
-        "macd_hist": -0.09856461782899656,
-        "sma_50": 20.135000076293945,
-        "sma_200": 19.14416938781738,
-        "atr_14": 0.30357142857142855,
+        "price": 20.350000381469727,
+        "rsi_14": 40.47620128882249,
+        "ema_12": 20.492196842073568,
+        "ema_26": 20.473195014991422,
+        "macd": 0.01900182708214615,
+        "macd_signal": 0.11065218702244708,
+        "macd_hist": -0.09165035994030094,
+        "sma_50": 20.164000091552733,
+        "sma_200": 19.144790210723876,
+        "atr_14": 0.29285717010498047,
         "cdc_zone": "green",
         "history_days": 241
       },
@@ -719,35 +747,35 @@
           "headline": "BAY ปล่อยกรีนโลน 1,200 ล้าน หนุน BDMS ลงทุนโรงพยาบาลเด็กสมิติเวช",
           "source": "Kaohoon (scrape)",
           "url": "https://www.kaohoon.com/pr/885014",
-          "published_at": "2026-12-24T18:08:42.673662+07:00",
+          "published_at": "2026-12-25T18:18:31.404677+07:00",
           "sentiment": -1.0
         },
         {
           "headline": "“โกลเบล็ก” ชู 4 หุ้นปลอดภัย ADVANC-TRUE-BDMS-PR9 สู้ตลาดผันผวน",
           "source": "Kaohoon (scrape)",
           "url": "https://www.kaohoon.com/news/886695",
-          "published_at": "2026-12-24T18:08:42.673581+07:00",
+          "published_at": "2026-12-25T18:18:31.404595+07:00",
           "sentiment": 0.0
         },
         {
           "headline": "BDMS แจงเหตุโจมตีไซเบอร์ เร่งตรวจสอบข้อมูลรั่วไหล ยันไม่กระทบข้อมูลสุขภาพ-การเงิน",
           "source": "Kaohoon (scrape)",
           "url": "https://www.kaohoon.com/news/887410",
-          "published_at": "2026-12-24T18:08:42.673501+07:00",
+          "published_at": "2026-12-25T18:18:31.404516+07:00",
           "sentiment": 0.0
         },
         {
           "headline": "CGSI มอง SET เสี่ยงปรับฐาน เซ่นแรงขายหุ้น AI-เทคฯ จับตาเฟด ชู BDMS-CPALL",
           "source": "Kaohoon (scrape)",
           "url": "https://www.kaohoon.com/news/887539",
-          "published_at": "2026-12-24T18:08:42.673423+07:00",
+          "published_at": "2026-12-25T18:18:31.404436+07:00",
           "sentiment": 0.0
         },
         {
           "headline": "CGSI มอง SET แกว่งกรอบ 1,450-1,475 จุด จับตาผลประชุมเฟด ชู BDMS-PTTEP",
           "source": "Kaohoon (scrape)",
           "url": "https://www.kaohoon.com/news/887876",
-          "published_at": "2026-12-24T18:08:42.673345+07:00",
+          "published_at": "2026-12-25T18:18:31.404359+07:00",
           "sentiment": 0.0
         }
       ],
@@ -755,23 +783,23 @@
         "short_term": {
           "action": "HOLD",
           "confidence": 0.52,
-          "target_price": 20.19,
-          "stop_loss": 19.24,
-          "reasoning": "CCI short-term = -0.03, RSI = 34.9, อยู่ในโซน green [rule-based fallback]"
+          "target_price": 20.28,
+          "stop_loss": 19.33,
+          "reasoning": "CCI short-term = -0.03, RSI = 40.5, อยู่ในโซน green [rule-based fallback]"
         },
         "medium_term": {
           "action": "HOLD",
           "confidence": 0.51,
-          "target_price": 20.3,
-          "stop_loss": 19.24,
-          "reasoning": "CCI medium-term = +0.03, RSI = 34.9, อยู่ในโซน green [rule-based fallback]"
+          "target_price": 20.4,
+          "stop_loss": 19.33,
+          "reasoning": "CCI medium-term = +0.03, RSI = 40.5, อยู่ในโซน green [rule-based fallback]"
         },
         "long_term": {
           "action": "HOLD",
           "confidence": 0.61,
-          "target_price": 20.69,
-          "stop_loss": 19.24,
-          "reasoning": "CCI long-term = +0.21, RSI = 34.9, อยู่ในโซน green [rule-based fallback]"
+          "target_price": 20.79,
+          "stop_loss": 19.33,
+          "reasoning": "CCI long-term = +0.21, RSI = 40.5, อยู่ในโซน green [rule-based fallback]"
         }
       },
       "risk_flags": []
@@ -780,18 +808,18 @@
       "symbol": "GULF.BK",
       "name": "กัลฟ์ เอ็นเนอร์จี",
       "sector": "Energy",
-      "price": 59.75,
-      "change_pct": 0.42,
+      "price": 59.5,
+      "change_pct": -0.42,
       "indicators": {
-        "price": 59.75,
-        "rsi_14": 45.00000000000001,
-        "ema_12": 59.51403689238399,
-        "ema_26": 59.80929680499653,
-        "macd": -0.29525991261253637,
-        "macd_signal": -0.40384550309298756,
-        "macd_hist": 0.10858559048045119,
-        "sma_50": 60.57,
-        "sma_200": 61.05848789215088,
+        "price": 59.5,
+        "rsi_14": 47.368421052631575,
+        "ema_12": 59.511877370478764,
+        "ema_26": 59.78638592846581,
+        "macd": -0.27450855798704765,
+        "macd_signal": -0.3779781114206745,
+        "macd_hist": 0.10346955343362685,
+        "sma_50": 60.575,
+        "sma_200": 61.058684463500974,
         "atr_14": 0.8392857142857143,
         "cdc_zone": "red",
         "history_days": 241
@@ -807,35 +835,35 @@
           "headline": "GULF คว้ารางวัล The Future 50 Corporate 2026 ตอกย้ำศักยภาพลงทุนพลังงาน-ดิจิทัล",
           "source": "Kaohoon (scrape)",
           "url": "https://www.kaohoon.com/pr/887199",
-          "published_at": "2026-12-24T18:08:54.656159+07:00",
+          "published_at": "2026-12-25T18:18:44.126596+07:00",
           "sentiment": -1.0
         },
         {
           "headline": "“สารัชถ์” เจียดขายหุ้น GULF สองวัน 9.6 ล้านหุ้น รับเงิน 577 ล้านบาท",
           "source": "Kaohoon (scrape)",
           "url": "https://www.kaohoon.com/news/887271",
-          "published_at": "2026-12-24T18:08:54.656079+07:00",
+          "published_at": "2026-12-25T18:18:44.126517+07:00",
           "sentiment": 0.0
         },
         {
           "headline": "“สมิทธ์” ชูกลยุทธ์ GULF รุก Data Center-AI ปลดล็อก K-Shaped ยกระดับเศรษฐกิจไทย",
           "source": "Kaohoon (scrape)",
           "url": "https://www.kaohoon.com/news/887711",
-          "published_at": "2026-12-24T18:08:54.656000+07:00",
+          "published_at": "2026-12-25T18:18:44.126435+07:00",
           "sentiment": -1.0
         },
         {
           "headline": "“กรรณ์” ลุ้น SET ฟื้นหากเฟดไม่ส่งสัญญาณเข้ม แนะถือหุ้น รพ.-ค้าปลีก สะสม DELTA-GULF",
           "source": "Kaohoon (scrape)",
           "url": "https://www.kaohoon.com/news/887927",
-          "published_at": "2026-12-24T18:08:54.655919+07:00",
+          "published_at": "2026-12-25T18:18:44.126351+07:00",
           "sentiment": 0.0
         },
         {
           "headline": "GULF ส่งมอบโซลาร์เซลล์ “บ้านปิพอ” จ.เชียงใหม่ เปิดโลกดิจิทัล ยกระดับคุณภาพชีวิตชุมชน",
           "source": "Kaohoon (scrape)",
           "url": "https://www.kaohoon.com/pr/889318",
-          "published_at": "2026-12-24T18:08:54.655838+07:00",
+          "published_at": "2026-12-25T18:18:44.126266+07:00",
           "sentiment": 0.0
         }
       ],
@@ -843,23 +871,23 @@
         "short_term": {
           "action": "HOLD",
           "confidence": 0.51,
-          "target_price": 59.58,
-          "stop_loss": 56.76,
-          "reasoning": "CCI short-term = -0.03, RSI = 45.0, อยู่ในโซน red [rule-based fallback]"
+          "target_price": 59.33,
+          "stop_loss": 56.52,
+          "reasoning": "CCI short-term = -0.03, RSI = 47.4, อยู่ในโซน red [rule-based fallback]"
         },
         "medium_term": {
           "action": "HOLD",
           "confidence": 0.55,
-          "target_price": 59.18,
-          "stop_loss": 56.76,
-          "reasoning": "CCI medium-term = -0.10, RSI = 45.0, อยู่ในโซน red [rule-based fallback]"
+          "target_price": 58.93,
+          "stop_loss": 56.52,
+          "reasoning": "CCI medium-term = -0.10, RSI = 47.4, อยู่ในโซน red [rule-based fallback]"
         },
         "long_term": {
           "action": "HOLD",
           "confidence": 0.64,
-          "target_price": 58.07,
-          "stop_loss": 56.76,
-          "reasoning": "CCI long-term = -0.28, RSI = 45.0, อยู่ในโซน red [rule-based fallback]"
+          "target_price": 57.82,
+          "stop_loss": 56.52,
+          "reasoning": "CCI long-term = -0.28, RSI = 47.4, อยู่ในโซน red [rule-based fallback]"
         }
       },
       "risk_flags": [
@@ -870,19 +898,19 @@
       "symbol": "DELTA.BK",
       "name": "เดลต้า อีเลคโทรนิคส์",
       "sector": "Electronics",
-      "price": 183.5,
-      "change_pct": 2.8,
+      "price": 190.0,
+      "change_pct": 3.54,
       "indicators": {
-        "price": 183.5,
-        "rsi_14": 53.246753246753244,
-        "ema_12": 177.95842500683432,
-        "ema_26": 182.55115896314248,
-        "macd": -4.592733956308166,
-        "macd_signal": -7.012257667841929,
-        "macd_hist": 2.4195237115337633,
-        "sma_50": 198.48,
-        "sma_200": 267.11420303344727,
-        "atr_14": 6.928571428571429,
+        "price": 190.0,
+        "rsi_14": 59.375,
+        "ema_12": 179.81097500578286,
+        "ema_26": 183.10292492193224,
+        "macd": -3.2919499161493775,
+        "macd_signal": -6.268196061673215,
+        "macd_hist": 2.976246145523837,
+        "sma_50": 196.92,
+        "sma_200": 266.8269999694824,
+        "atr_14": 7.071428571428571,
         "cdc_zone": "red",
         "history_days": 241
       },
@@ -891,20 +919,13 @@
       "cci_short": 0.568,
       "cci_medium": 0.415,
       "cci_long": 0.02,
-      "news_count_7d": 2,
+      "news_count_7d": 1,
       "top_news": [
         {
-          "headline": "ภาวะตลาดอนุพันธ์: เด้งขึ้นตามแรงซื้อกลุ่มแบงก์ -DELTA หลังหุ้นเทคฟื้น",
-          "source": "Infoquest",
-          "url": "https://www.infoquest.co.th/2026/698325",
-          "published_at": "2026-12-24T18:07:05+07:00",
-          "sentiment": 1.0
-        },
-        {
-          "headline": "สรุป SET100 วันนี้ DELTA บวกสูงสุด 2.8%",
+          "headline": "สรุป SET100 เช้านี้ DELTA บวกสูงสุด 3.54%",
           "source": "Kaohoon",
-          "url": "https://www.kaohoon.com/summary/891861",
-          "published_at": "2026-12-24T17:34:47+07:00",
+          "url": "https://www.kaohoon.com/summary/892126",
+          "published_at": "2026-12-25T16:56:31+07:00",
           "sentiment": 1.0
         }
       ],
@@ -912,23 +933,23 @@
         "short_term": {
           "action": "HOLD",
           "confidence": 0.4,
-          "target_price": 193.92,
-          "stop_loss": 174.32,
-          "reasoning": "CCI short-term = +0.57, RSI = 53.2, อยู่ในโซน red [rule-based fallback] [Guardrail: signal conflict between technical and sentiment]"
+          "target_price": 200.79,
+          "stop_loss": 180.5,
+          "reasoning": "CCI short-term = +0.57, RSI = 59.4, อยู่ในโซน red [rule-based fallback] [Guardrail: signal conflict between technical and sentiment]"
         },
         "medium_term": {
           "action": "HOLD",
           "confidence": 0.4,
-          "target_price": 191.12,
-          "stop_loss": 174.32,
-          "reasoning": "CCI medium-term = +0.41, RSI = 53.2, อยู่ในโซน red [rule-based fallback] [Guardrail: signal conflict between technical and sentiment]"
+          "target_price": 197.89,
+          "stop_loss": 180.5,
+          "reasoning": "CCI medium-term = +0.41, RSI = 59.4, อยู่ในโซน red [rule-based fallback] [Guardrail: signal conflict between technical and sentiment]"
         },
         "long_term": {
           "action": "HOLD",
           "confidence": 0.51,
-          "target_price": 183.87,
-          "stop_loss": 174.32,
-          "reasoning": "CCI long-term = +0.02, RSI = 53.2, อยู่ในโซน red [rule-based fallback]"
+          "target_price": 190.38,
+          "stop_loss": 180.5,
+          "reasoning": "CCI long-term = +0.02, RSI = 59.4, อยู่ในโซน red [rule-based fallback]"
         }
       },
       "risk_flags": [
@@ -940,86 +961,86 @@
       "symbol": "MINT.BK",
       "name": "ไมเนอร์ อินเตอร์เนชั่นแนล",
       "sector": "Tourism",
-      "price": 23.299999237060547,
+      "price": 23.25,
       "change_pct": -0.21,
       "indicators": {
-        "price": 23.299999237060547,
-        "rsi_14": 65.07931221772063,
-        "ema_12": 23.17960601347442,
-        "ema_26": 22.695702838234308,
-        "macd": 0.48390317524011195,
-        "macd_signal": 0.471706179650084,
-        "macd_hist": 0.01219699559002796,
-        "sma_50": 21.764000091552735,
-        "sma_200": 22.0617640209198,
+        "price": 23.25,
+        "rsi_14": 64.06246554113457,
+        "ema_12": 23.19043585755528,
+        "ema_26": 22.736761885549274,
+        "macd": 0.4536739720060048,
+        "macd_signal": 0.4680997402872567,
+        "macd_hist": -0.014425768281251916,
+        "sma_50": 21.823000106811524,
+        "sma_200": 22.05100131034851,
         "atr_14": 0.4464287076677595,
         "cdc_zone": "green",
         "history_days": 241
       },
-      "technical_score": 0.31,
+      "technical_score": -0.01,
       "sentiment_score": 0.233,
-      "cci_short": 0.232,
-      "cci_medium": 0.292,
-      "cci_long": 0.315,
+      "cci_short": 0.088,
+      "cci_medium": 0.112,
+      "cci_long": 0.147,
       "news_count_7d": 10,
       "top_news": [
         {
           "headline": "“สุเชษฐ์” ชี้ SET แกว่งกรอบ 1,580-1,630 จุด ชู BCH-MINT-GULF หุ้นเด่น",
           "source": "Kaohoon (scrape)",
           "url": "https://www.kaohoon.com/news/867446",
-          "published_at": "2026-12-24T18:09:06.575678+07:00",
+          "published_at": "2026-12-25T18:18:55.601245+07:00",
           "sentiment": 1.0
         },
         {
           "headline": "MINT โกยกำไร Q3 แตะ 2.6 พันล้านบาท รับธุรกิจโรงแรมยุโรป-ไทย-มัลดีฟส์แกร่ง",
           "source": "Kaohoon (scrape)",
           "url": "https://www.kaohoon.com/news/880392",
-          "published_at": "2026-12-24T18:09:06.575597+07:00",
+          "published_at": "2026-12-25T18:18:55.601161+07:00",
           "sentiment": 0.3333333333333333
         },
         {
           "headline": "สรุปกระดานรายใหญ่เช้านี้ MINT มูลค่าสูงสุด 8.45 ล้านบาท",
           "source": "Kaohoon (scrape)",
           "url": "https://www.kaohoon.com/summary/880786",
-          "published_at": "2026-12-24T18:09:06.575516+07:00",
+          "published_at": "2026-12-25T18:18:55.601077+07:00",
           "sentiment": 0.0
         },
         {
           "headline": "KKPS เชียร์ซื้อ MINT เป้า 32 บาท ลุ้นกำไร Q4 โตต่อ รับธุรกิจโรงแรม-อาหารหนุน",
           "source": "Kaohoon (scrape)",
           "url": "https://www.kaohoon.com/news/882228",
-          "published_at": "2026-12-24T18:09:06.575434+07:00",
+          "published_at": "2026-12-25T18:18:55.600989+07:00",
           "sentiment": 1.0
         },
         {
           "headline": "“หยวนต้า” จี้ทบทวน “ชอร์ตเซล” หลังซัดมาร์เก็ตแคปวูบ 1 ล้านลบ. ชี้เป้า MINT-MGC เด่น",
           "source": "Kaohoon (scrape)",
           "url": "https://www.kaohoon.com/news/885115",
-          "published_at": "2026-12-24T18:09:06.575351+07:00",
+          "published_at": "2026-12-25T18:18:55.600890+07:00",
           "sentiment": 0.0
         }
       ],
       "recommendations": {
         "short_term": {
           "action": "HOLD",
-          "confidence": 0.62,
-          "target_price": 23.84,
-          "stop_loss": 22.13,
-          "reasoning": "CCI short-term = +0.23, RSI = 65.1, อยู่ในโซน green [rule-based fallback]"
+          "confidence": 0.54,
+          "target_price": 23.45,
+          "stop_loss": 22.09,
+          "reasoning": "CCI short-term = +0.09, RSI = 64.1, อยู่ในโซน green [rule-based fallback]"
         },
         "medium_term": {
           "action": "HOLD",
-          "confidence": 0.65,
-          "target_price": 23.98,
-          "stop_loss": 22.13,
-          "reasoning": "CCI medium-term = +0.29, RSI = 65.1, อยู่ในโซน green [rule-based fallback]"
+          "confidence": 0.56,
+          "target_price": 23.51,
+          "stop_loss": 22.09,
+          "reasoning": "CCI medium-term = +0.11, RSI = 64.1, อยู่ในโซน green [rule-based fallback]"
         },
         "long_term": {
-          "action": "BUY",
-          "confidence": 0.66,
-          "target_price": 24.03,
-          "stop_loss": 22.13,
-          "reasoning": "CCI long-term = +0.32, RSI = 65.1, อยู่ในโซน green [rule-based fallback]"
+          "action": "HOLD",
+          "confidence": 0.57,
+          "target_price": 23.59,
+          "stop_loss": 22.09,
+          "reasoning": "CCI long-term = +0.15, RSI = 64.1, อยู่ในโซน green [rule-based fallback]"
         }
       },
       "risk_flags": [
